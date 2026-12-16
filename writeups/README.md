@@ -11,6 +11,7 @@ commands. **Retired / permitted machines only.**
 |---|---|---|
 | [Active](./hackthebox/active.md) | Easy | GPP `cpassword` decryption, Kerberoasting |
 | [Cicada](./hackthebox/cicada.md) | Easy | Guest SMB enum, password spray, SeBackupPrivilege |
+| [EscapeTwo](./hackthebox/escapetwo.md) | Easy | Hidden `.xlsx` creds, MSSQL `xp_cmdshell`, password spray, WriteOwner, Shadow Credentials, AD CS ESC4 |
 | [Fluffy](./hackthebox/fluffy.md) | Easy | CVE-2025-24071, ACL chaining, ADCS ESC16 |
 | [Forest](./hackthebox/forest.md) | Easy | AS-REP Roasting, BloodHound, ACL abuse, DCSync |
 | [Sauna](./hackthebox/sauna.md) | Easy | Username OSINT, AS-REP Roasting, AutoLogon creds, DCSync |
