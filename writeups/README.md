@@ -18,6 +18,7 @@ commands. **Retired / permitted machines only.**
 | [Support](./hackthebox/support.md) | Easy | Anonymous SMB, .NET decompilation, LDAP `info` leak, RBCD |
 | [Timelapse](./hackthebox/timelapse.md) | Easy | Archive/PFX cracking, cert-based auth, LAPS abuse |
 | [Administrator](./hackthebox/administrator.md) | Medium | ACL chaining, password-manager cracking, targeted Kerberoast, DCSync |
+| [Authority](./hackthebox/authority.md) | Medium | Ansible Vault cracking, PWM LDAP config redirection, MachineAccountQuota, AD CS ESC1, Pass-the-Cert |
 | [Escape](./hackthebox/escape.md) | Medium | Guest SMB PDF, MSSQL hash capture, AD CS ESC1 |
 | [Monteverde](./hackthebox/monteverde.md) | Medium | Anonymous LDAP, password spray, Azure AD Connect extraction |
 | [Puppy](./hackthebox/puppy.md) | Medium | `GenericWrite` group abuse, KeePass, account re-enable, DPAPI |
@@ -64,6 +65,7 @@ commands. **Retired / permitted machines only.**
 | [Crafty](./hackthebox/crafty.md) | Easy | Log4Shell via Minecraft chat, custom `.jar` decompilation (CFR), hardcoded RCON credential reuse |
 | [Aero](./hackthebox/aero.md) | Medium | CVE-2023-38146 (ThemeBleed) — foothold |
 | [Jeeves](./hackthebox/jeeves.md) | Medium | Unauth Jenkins Groovy RCE, KeePass, Pass-the-Hash, NTFS ADS |
+| [Scrambled](./hackthebox/scrambled.md) | Medium | Kerberoasting, silver ticket, MSSQL `xp_cmdshell`, credential reuse — user flag only, root deliberately skipped |
 
 ### TryHackMe
 
